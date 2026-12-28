@@ -2,6 +2,7 @@ var m,aE,aF,aG,aH,aI,aJ,aK,aL,aM,aN,aO,aP,aQ,aR,aS,aT,aU,aV,aW,aX,aY,aZ,aa,ab,ac
                 me:()=>aE.fV,
                 territory:p=>ah.hZ[p],
                 singleplayer:()=>!!aE.lT,
+                replay:()=>!!aE.hu,
                 neutral:()=>aE.fi,
                 count:p=>ae.gs(p),
                 target:(p,i)=>ae.gx(p,i),
