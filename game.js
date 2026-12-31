@@ -3,6 +3,8 @@ var m,aE,aF,aG,aH,aI,aJ,aK,aL,aM,aN,aO,aP,aQ,aR,aS,aT,aU,aV,aW,aX,aY,aZ,aa,ab,ac
                 territory:p=>ah.hZ[p],
                 singleplayer:()=>!!aE.lT,
                 replay:()=>!!aE.hu,
+                teamGame:()=>!!aE.il,
+                team:p=>bj.aGf[p],
                 neutral:()=>aE.fi,
                 count:p=>ae.gs(p),
                 target:(p,i)=>ae.gx(p,i),
